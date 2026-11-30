@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محمد جمال - مستشار التمويل والخدمات البنكية</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+
+<body class="bg-dark text-light" style="font-family: 'Cairo', sans-serif;">
+
+    <nav
+        class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-warning border-opacity-25 sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning fs-3" href="#" id="nav-brand">محمد جمال</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-semibold gap-lg-3">
+                    <li class="nav-item"><a class="nav-link active" href="#hero" id="m-home">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" id="m-about">عني</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services" id="m-services">الخدمات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#calculator" id="m-calc">حاسبة التمويل</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" id="m-contact">اتصل بي</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2">
+                    <button class="btn btn-outline-warning btn-sm px-3 fw-bold" onclick="toggleLanguage()"
+                        id="lang-btn">English</button>
+                    <a href="https://wa.me/201067077902" target="_blank" class="btn btn-warning text-dark fw-bold px-4"
+                        id="btn-connect">تواصل الآن</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="py-5 min-vh-100 d-flex align-items-center"
+        style="background: linear-gradient(rgba(11, 19, 43, 0.88), rgba(11, 19, 43, 0.92)), url('mohamed-gamal.jpg') center/cover no-repeat;">
+        <div class="container py-4">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-7 text-center text-lg-start">
+                    <span class="badge bg-warning bg-opacity-25 text-warning px-3 py-2 fs-6 mb-3" id="hero-badge">مستشار
+                        التمويل والحلول الائتمانية</span>
+                    <h1 class="display-4 fw-bold mb-3"><span id="hero-welcome">أهلاً بك، أنا</span> <span
+                            class="text-warning" id="hero-name">محمد جمال</span></h1>
+                    <h2 class="h4 fw-semibold mb-4 text-light text-opacity-75" id="hero-sub">تسهيل إجراءات التمويل وبناء
+                        خطط مالية تناسبك</h2>
+                    <p class="fs-5 text-secondary mb-5" id="hero-desc">أساعد الأفراد والشركات في الحصول على أفضل برامج
+                        التمويل الشخصي، العقاري، وتمويل المشروعات بأقل المستندات وأسرع موافقة بنكية، خطوة بخطوة معك
+                        لتسهيل كافة الإجراءات دون الحاجة لزيارة الفرع.</p>
+                    <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3">
+                        <a href="#calculator" class="btn btn-warning text-dark fw-bold btn-lg px-5 py-3 fs-6"
+                            id="btn-calc">احسب قسطك الآن</a>
+                        <a href="https://wa.me/201067077902" target="_blank"
+                            class="btn btn-outline-light btn-lg px-4 py-3 fs-6" id="btn-wa">تواصل عبر واتساب <i
+                                class="fab fa-whatsapp ms-2"></i></a>
+                    </div>
+
+                    <div class="row mt-5 pt-4 border-top border-secondary border-opacity-25 g-4">
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning mb-1">500+</h3>
+                            <p class="small text-secondary mb-0" id="stat-1">عميل تم خدمتهم</p>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning mb-1">98%</h3>
+                            <p class="small text-secondary mb-0" id="stat-2">نسبة الموافقة</p>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning mb-1">+5</h3>
+                            <p class="small text-secondary mb-0" id="stat-3">سنوات خبرة ميدانية</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <img src="Mohamed Img.jpeg" alt="محمد جمال"
+                        class="img-fluid rounded-4 border-bottom border-warning border-4 shadow-lg"
+                        style="max-height: 500px; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-black bg-opacity-50">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="text-warning fw-bold mb-2 d-block" id="about-span">عن الخدمات التي أقدمها</span>
+                    <h2 class="fw-bold display-6 mb-4" id="about-title">لماذا تختار التعامل معي مباشرة؟</h2>
+                    <p class="text-secondary fs-5" id="about-p1">بصفتي مسؤول مبيعات خارجية بخبرة سنوات، أدرك تماماً أن
+                        زيارة البنوك وتجهيز الأوراق قد يكون أمراً مرهقاً. لذلك، قررت أن أكون مستشارك المالي الميداني.
+                    </p>
+                    <p class="text-secondary fs-5 mb-0" id="about-p2">أقوم بزيارتك في مكان عملك أو منزلك، لدراسة احتياجك
+                        المالي بدقة، وتوفير العروض التمويلية الأنسب لك بمرونة تامة وبأقل نسبة فائدة ممكنة، مع متابعة
+                        دورة القرض من التقديم وحتى الصرف.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card bg-dark border-secondary border-opacity-25 h-100 p-3 rounded-4">
+                                <div class="card-body">
+                                    <div class="bg-warning bg-opacity-10 text-warning rounded-3 d-inline-flex align-items-center justify-content-center mb-3"
+                                        style="width: 50px; height: 50px;">
+                                        <i class="fas fa-route fs-4"></i>
+                                    </div>
+                                    <h5 class="fw-bold text-light" id="about-c1-t">خدمة ميدانية</h5>
+                                    <p class="text-secondary small mb-0" id="about-c1-d">لا داعي لتعطيل يومك، آتيك أينما
+                                        كنت لإنهاء كافة الأوراق وتوقيع الطلبات.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card bg-dark border-secondary border-opacity-25 h-100 p-3 rounded-4">
+                                <div class="card-body">
+                                    <div class="bg-warning bg-opacity-10 text-warning rounded-3 d-inline-flex align-items-center justify-content-center mb-3"
+                                        style="width: 50px; height: 50px;">
+                                        <i class="fas fa-hand-holding-usd fs-4"></i>
+                                    </div>
+                                    <h5 class="fw-bold text-light" id="about-c2-t">برامج متنوعة</h5>
+                                    <p class="text-secondary small mb-0" id="about-c2-d">حلول تناسب الموظفين، أصحاب
+                                        الأعمال، المهن الحرة، والأطباء بقيم تمويلية ضخمة.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card bg-dark border-secondary border-opacity-25 h-100 p-3 rounded-4">
+                                <div class="card-body">
+                                    <div class="bg-warning bg-opacity-10 text-warning rounded-3 d-inline-flex align-items-center justify-content-center mb-3"
+                                        style="width: 50px; height: 50px;">
+                                        <i class="fas fa-percentage fs-4"></i>
+                                    </div>
+                                    <h5 class="fw-bold text-light" id="about-c3-t">معدلات تنافسية</h5>
+                                    <p class="text-secondary small mb-0" id="about-c3-d">أسعى دائماً لاقتراح البرامج ذات
+                                        الفائدة الأقل وفترات السداد الأطول المتاحة.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card bg-dark border-secondary border-opacity-25 h-100 p-3 rounded-4">
+                                <div class="card-body">
+                                    <div class="bg-warning bg-opacity-10 text-warning rounded-3 d-inline-flex align-items-center justify-content-center mb-3"
+                                        style="width: 50px; height: 50px;">
+                                        <i class="fas fa-shield-alt fs-4"></i>
+                                    </div>
+                                    <h5 class="fw-bold text-light" id="about-c4-t">أمان وخصوصية</h5>
+                                    <p class="text-secondary small mb-0" id="about-c4-d">تتم مراجعة ومعالجة كافة
+                                        مستنداتك وبياناتك الشخصية بأقصى درجات السرية والمسؤولية.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="text-warning fw-bold" id="serv-span">الحلول التمويلية</span>
+                <h2 class="display-6 fw-bold" id="serv-title">الخدمات وبرامج التمويل المتاحة</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div
+                        class="card bg-black bg-opacity-50 border-secondary border-opacity-25 h-100 p-4 rounded-4 text-center">
+                        <div class="card-body">
+                            <div class="bg-warning bg-opacity-10 text-warning rounded-3 d-inline-flex align-items-center justify-content-center mb-4"
+                                style="width: 60px; height: 60px;">
+                                <i class="fas fa-user-tie fs-3"></i>
+                            </div>
+                            <h4 class="fw-bold text-light mb-3" id="serv-1-t">التمويل الشخصي للموظفين</h4>
+                            <p class="text-secondary small mb-0" id="serv-1-d">سواء كان راتبك محولاً أو بدون تحويل، نوفر
+                                برامج مخصصة لموظفي الحكومة والقطاع الخاص بآجال سداد مريحة ومبالغ تصل إلى مستويات قياسية.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div
+                        class="card bg-black bg-opacity-50 border-secondary border-opacity-25 h-100 p-4 rounded-4 text-center">
+                        <div class="card-body">
+                            <div class="bg-warning bg-opacity-10 text-warning rounded-3 d-inline-flex align-items-center justify-content-center mb-4"
+                                style="width: 60px; height: 60px;">
+                                <i class="fas fa-store fs-3"></i>
+                            </div>
+                            <h4 class="fw-bold text-light mb-3" id="serv-2-t">تمويل أصحاب الأعمال والمهن الحرة</h4>
+                            <p class="text-secondary small mb-0" id="serv-2-d">دعم وتوسيع لنشاطك التجاري أو عيادتك أو
+                                مكتبك بناءً على السجل التجاري أو كشف الحساب البنكي بدون تعقيدات.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div
+                        class="card bg-black bg-opacity-50 border-secondary border-opacity-25 h-100 p-4 rounded-4 text-center">
+                        <div class="card-body">
+                            <div class="bg-warning bg-opacity-10 text-warning rounded-3 d-inline-flex align-items-center justify-content-center mb-4"
+                                style="width: 60px; height: 60px;">
+                                <i class="fas fa-car fs-3"></i>
+                            </div>
+                            <h4 class="fw-bold text-light mb-3" id="serv-3-t">قروض السيارات والتمويل العقاري</h4>
+                            <p class="text-secondary small mb-0" id="serv-3-d">امتلك سيارة أحلامك أو منزلك الجديد الآن
+                                عبر باقة من أكثر الأنظمة مرونة وبأقل مقدم ممكن.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="py-5 bg-black bg-opacity-50">
+        <div class="container py-5">
+            <div class="card bg-dark border-warning border-opacity-25 rounded-4 p-4 p-md-5">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <span class="text-warning fw-bold d-block mb-2" id="calc-span">احسب تقديراً أولياً</span>
+                        <h2 class="fw-bold display-6 text-light mb-4" id="calc-title">حاسبة القسط التقديرية</h2>
+                        <p class="text-secondary" id="calc-p1">حرك المؤشرات لاختيار مبلغ التمويل الذي تحتاجه ومدة
+                            السداد، لترى قيمة القسط الشهري التقريبي.</p>
+                        <div
+                            class="alert alert-warning bg-warning bg-opacity-10 border-warning border-opacity-25 text-light mt-4 mb-0">
+                            <strong class="text-warning d-block mb-1" id="calc-note">ملاحظة هامة:</strong>
+                            <span class="small text-secondary" id="calc-note-desc">تختلف الفوائد والنسب حسب طبيعة عملك
+                                والبرنامج التمويلي، سأقوم بحساب القيمة الدقيقة لك فور تواصلك معي.</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="bg-black bg-opacity-50 p-4 rounded-4 border border-secondary border-opacity-25">
+                            <div class="mb-4">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <label class="form-label fw-semibold text-light" id="calc-amt-lbl">مبلغ التمويل
+                                        المطلوب</label>
+                                    <span class="text-warning fw-bold"><span id="amount-val">150,000</span> <span
+                                            id="calc-currency">جنيه</span></span>
+                                </div>
+                                <input type="range" class="form-range" id="amount-slider" min="20000" max="1000000"
+                                    step="10000" value="150000">
+                            </div>
+                            <div class="mb-4">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <label class="form-label fw-semibold text-light" id="calc-dur-lbl">مدة
+                                        السداد</label>
+                                    <span class="text-warning fw-bold"><span id="duration-val">5</span> <span
+                                            id="calc-years">سنوات</span></span>
+                                </div>
+                                <input type="range" class="form-range" id="duration-slider" min="1" max="10" step="1"
+                                    value="5">
+                            </div>
+                            <div
+                                class="border-top border-secondary border-opacity-25 pt-4 mb-4 d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h5 class="fw-bold text-light mb-1" id="calc-est-lbl">القسط الشهري التقريبي</h5>
+                                    <p class="small text-secondary mb-0" id="calc-est-sub">بناءً على فائدة تقديرية</p>
+                                </div>
+                                <h3 class="fw-bold text-warning mb-0"><span id="monthly-installment">3,809</span> <span
+                                        class="fs-6" id="calc-curr-mo">جنيه / شهر</span></h3>
+                            </div>
+                            <button onclick="sendCalculatedData()" class="btn btn-warning text-dark fw-bold w-100 py-3"
+                                id="calc-btn">تقديم طلب بهذا التقدير</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container text-center py-5">
+            <h2 class="display-6 fw-bold mb-4" id="cta-title">هل أنت جاهز لبدء الخطوة القادمة؟</h2>
+            <p class="text-secondary fs-5 mb-5 mx-auto" style="max-width: 650px;" id="cta-desc">لا تتردد في الاتصال بي
+                أو إرسال رسالة واتساب للاستفسار عن أي تفاصيل، سأكون سعيداً بخدمتك وتوفير وقتك وجهدك.</p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="https://wa.me/201067077902" target="_blank"
+                    class="btn btn-warning text-dark fw-bold btn-lg px-5 py-3" id="cta-wa">تواصل واتساب <i
+                        class="fab fa-whatsapp ms-2"></i></a>
+                <a href="tel:+201067077902" class="btn btn-outline-light btn-lg px-5 py-3" id="cta-phone">اتصل هاتفياً
+                    <i class="fas fa-phone ms-2"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 border-top border-secondary border-opacity-25 bg-black">
+        <div class="container text-center d-md-flex align-items-center justify-content-between">
+            <p class="small text-secondary mb-2 mb-md-0" id="foot-copy">&copy; 2026 محمد جمال - جميع الحقوق محفوظة.</p>
+            <p class="small text-secondary mb-0" style="font-size: 11px;" id="foot-legal">تنويه: هذه الصفحة شخصية لممثّل
+                مبيعات معتمد لتسهيل إجراءات التمويل وليست الموقع الرسمي للبنك.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const amountSlider = document.getElementById('amount-slider');
+        const durationSlider = document.getElementById('duration-slider');
+        const amountVal = document.getElementById('amount-val');
+        const durationVal = document.getElementById('duration-val');
+        const monthlyInstallment = document.getElementById('monthly-installment');
+
+        function calculateLoan() {
+            const principal = parseFloat(amountSlider.value);
+            const years = parseInt(durationSlider.value);
+            const annualRate = 0.18;
+            const months = years * 12;
+            const monthlyRate = annualRate / 12;
+            const installment = (principal * monthlyRate * Math.pow(1 + monthlyRate, months)) / (Math.pow(1 + monthlyRate, months) - 1);
+
+            amountVal.innerText = principal.toLocaleString('en-US');
+            durationVal.innerText = years;
+            monthlyInstallment.innerText = Math.round(installment).toLocaleString('en-US');
+        }
+
+        amountSlider.addEventListener('input', calculateLoan);
+        durationSlider.addEventListener('input', calculateLoan);
+        calculateLoan();
+
+        function sendCalculatedData() {
+            const amt = amountSlider.value;
+            const dur = durationSlider.value;
+            const est = monthlyInstallment.innerText;
+            const message = encodeURIComponent(`مرحباً أستاذ محمد، أرغب بالاستفسار والتقديم على تمويل بقيمة ${amt} جنيه، لفترة سداد ${dur} سنوات (القسط التقديري: ${est} ج.م)`);
+            window.open(`https://wa.me/201067077902?text=${message}`, '_blank');
+        }
+
+        let currentLang = 'ar';
+        const trans = {
+            ar: {
+                brand: "محمد جمال", mHome: "الرئيسية", mAbout: "عني", mServices: "الخدمات", mCalc: "حاسبة التمويل", mContact: "اتصل بي",
+                btnConn: "تواصل الآن", badge: "مستشار التمويل والحلول الائتمانية", heroWelcome: "أهلاً بك، أنا", heroName: "محمد جمال",
+                heroSub: "تسهيل إجراءات التمويل وبناء خطط مالية تناسبك",
+                heroDesc: "أساعد الأفراد والشركات في الحصول على أفضل برامج التمويل الشخصي، العقاري، وتمويل المشروعات بأقل المستندات وأسرع موافقة بنكية، خطوة بخطوة معك لتسهيل كافة الإجراءات دون الحاجة لزيارة الفرع.",
+                btnCalc: "احسب قسطك الآن", btnWa: "تواصل عبر واتساب", stat1: "عميل تم خدمتهم", stat2: "نسبة الموافقة", stat3: "سنوات خبرة ميدانية",
+                aboutSpan: "عن الخدمات التي أقدمها", aboutTitle: "لماذا تختار التعامل معي مباشرة؟",
+                aboutP1: "بصفتي مسؤول مبيعات خارجية بخبرة سنوات، أدرك تماماً أن زيارة البنوك وتجهيز الأوراق قد يكون أمراً مرهقاً. لذلك، قررت أن أكون مستشارك المالي الميداني.",
+                aboutP2: "أقوم بزيارتك في مكان عملك أو منزلك، لدراسة احتياجك المالي بدقة، وتوفير العروض التمويلية الأنسب لك بمرونة تامة وبأقل نسبة فائدة ممكنة، مع متابعة دورة القرض من التقديم وحتى الصرف.",
+                aboutC1T: "خدمة ميدانية", aboutC1D: "لا داعي لتعطيل يومك، آتيك أينما كنت لإنهاء كافة الأوراق وتوقيع الطلبات.",
+                aboutC2T: "برامج متنوعة", aboutC2D: "حلول تناسب الموظفين، أصحاب الأعمال، المهن الحرة، والأطباء بقيم تمويلية ضخمة.",
+                aboutC3T: "معدلات تنافسية", aboutC3D: "أسعى دائماً لاقتراح البرامج ذات الفائدة الأقل وفترات السداد الأطول المتاحة.",
+                aboutC4T: "أمان وخصوصية", aboutC4D: "تتم مراجعة ومعالجة كافة مستنداتك وبياناتك الشخصية بأقصى درجات السرية والمسؤولية.",
+                servSpan: "الحلول التمويلية", servTitle: "الخدمات وبرامج التمويل المتاحة",
+                serv1t: "التمويل الشخصي للموظفين", serv1d: "سواء كان راتبك محولاً أو بدون تحويل، نوفر برامج مخصصة لموظفي الحكومة والقطاع الخاص بآجال سداد مريحة ومبالغ تصل إلى مستويات قياسية.",
+                serv2t: "تمويل أصحاب الأعمال والمهن الحرة", serv2d: "دعم وتوسيع لنشاطك التجاري أو عيادتك أو مكتبك بناءً على السجل التجاري أو كشف الحساب البنكي بدون تعقيدات.",
+                serv3t: "قروض السيارات والتمويل العقاري", serv3d: "امتلك سيارة أحلامك أو منزلك الجديد الآن عبر باقة من أكثر الأنظمة مرونة وبأقل مقدم ممكن.",
+                calcSpan: "احسب تقديراً أولياً", calcTitle: "حاسبة القسط التقديرية", calcP1: "حرك المؤشرات لاختيار مبلغ التمويل الذي تحتاجه ومدة السداد، لترى قيمة القسط الشهري التقريبي.",
+                calcNote: "ملاحظة هامة:", calcNoteDesc: "تختلف الفوائد والنسب حسب طبيعة عملك والبرنامج التمويلي، سأقوم بحساب القيمة الدقيقة لك فور تواصلك معي.",
+                calcAmtLbl: "مبلغ التمويل المطلوب", calcCurrency: "جنيه", calcDurLbl: "مدة السداد", calcYears: "سنوات",
+                calcEstLbl: "القسط الشهري التقريبي", calcEstSub: "بناءً على فائدة تقديرية", calcCurrMo: "جنيه / شهر", calcBtn: "تقديم طلب بهذا التقدير",
+                ctaTitle: "هل أنت جاهز لبدء الخطوة القادمة؟", ctaDesc: "لا تتردد في الاتصال بي أو إرسال رسالة واتساب للاستفسار عن أي تفاصيل، سأكون سعيداً بخدمتك وتوفير وقتك وجهدك.",
+                ctaWa: "تواصل واتساب", ctaPhone: "اتصل هاتفياً", footCopy: "© 2026 محمد جمال - جميع الحقوق محفوظة.",
+                footLegal: "تنويه: هذه الصفحة شخصية لممثّل مبيعات معتمد لتسهيل إجراءات التمويل وليست الموقع الرسمي للبنك."
+            },
+            en: {
+                brand: "Mohamed Gamal", mHome: "Home", mAbout: "About Me", mServices: "Services", mCalc: "Loan Calculator", mContact: "Contact",
+                btnConn: "Connect Now", badge: "Financial & Credit Advisor", heroWelcome: "Welcome, I'm", heroName: "Mohamed Gamal",
+                heroSub: "Flexible financing with expert advice, made simple",
+                heroDesc: "I assist individuals and businesses in securing the best personal, car, mortgage, and business loans with minimal paperwork and fast approvals—saving your time.",
+                btnCalc: "Calculate Now", btnWa: "WhatsApp Chat", stat1: "Clients Served", stat2: "Approval Rate", stat3: "Years Experience",
+                aboutSpan: "My Services Philosophy", aboutTitle: "Why Choose a Direct Advisor?",
+                aboutP1: "As an outdoor sales specialist with years of banking experience, I know going to bank branches and handling paperwork is tiring. That’s why I operate as your direct mobile advisor.",
+                aboutP2: "I will visit you at your work or home, carefully assess your financial needs, and customize the best available bank loan with flexible terms, managing everything from submission to payout.",
+                aboutC1T: "On-site Service", aboutC1D: "No need to disturb your day—I will meet you anywhere to gather and complete all documents.",
+                aboutC2T: "Diverse Programs", aboutC2D: "Catering to employees, business owners, professionals, and doctors with huge loan ceilings.",
+                aboutC3T: "Competitive Rates", aboutC3D: "I aim to offer options with the lowest interest and longest repayment periods available.",
+                aboutC4T: "Secured & Private", aboutC4D: "All your sensitive data and personal documents are treated with the highest integrity and privacy.",
+                servSpan: "Flexible Programs", servTitle: "Loan Options Available",
+                serv1t: "Personal Loans for Employees", serv1d: "Whether your salary is transferred or not, we offer specialized programs for public/private employees with long repayment terms and higher limits.",
+                serv2t: "Business & Freelancers Loans", serv2d: "Expand your business, clinic, or firm using commercial registries or bank statements without complications.",
+                serv3t: "Auto & Mortgage Loans", serv3d: "Get your dream car or new home now through flexible systems with the lowest possible down payments.",
+                calcSpan: "Get An Estimate", calcTitle: "Repayment Calculator", calcP1: "Move sliders to pick desired loan amount and tenure to show your estimated monthly payment.",
+                calcNote: "Note:", calcNoteDesc: "Rates vary by profile and program. I will calculate the exact pricing for you once we connect.",
+                calcAmtLbl: "Desired Loan Amount", calcCurrency: "EGP", calcDurLbl: "Loan Duration", calcYears: "Years",
+                calcEstLbl: "Estimated Monthly Payment", calcEstSub: "Using average interest", calcCurrMo: "EGP / Mo", calcBtn: "Apply with this Estimate",
+                ctaTitle: "Ready to Take the Next Step?", ctaDesc: "Do not hesitate to call me or send a WhatsApp message for any questions. I would be glad to save your time and hassle.",
+                ctaWa: "WhatsApp Now", ctaPhone: "Call Direct", footCopy: "© 2026 Mohamed Gamal - All rights reserved.",
+                footLegal: "Disclaimer: This is a personal page of an authorized direct sales agent to facilitate financing processes and is not the official bank website."
+            }
+        };
+
+        function toggleLanguage() {
+            currentLang = (currentLang === 'ar') ? 'en' : 'ar';
+            const dir = (currentLang === 'ar') ? 'rtl' : 'ltr';
+
+            document.documentElement.dir = dir;
+            document.documentElement.lang = currentLang;
+
+            document.getElementById('lang-btn').innerText = (currentLang === 'ar') ? 'English' : 'العربية';
+
+            const bsCSS = document.querySelector('link[href*="bootstrap"]');
+            bsCSS.href = (currentLang === 'en')
+                ? "https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+                : "https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css";
+
+            document.getElementById('nav-brand').innerText = trans[currentLang].brand;
+            document.getElementById('m-home').innerText = trans[currentLang].mHome;
+            document.getElementById('m-about').innerText = trans[currentLang].mAbout;
+            document.getElementById('m-services').innerText = trans[currentLang].mServices;
+            document.getElementById('m-calc').innerText = trans[currentLang].mCalc;
+            document.getElementById('m-contact').innerText = trans[currentLang].mContact;
+            document.getElementById('btn-connect').innerText = trans[currentLang].btnConn;
+
+            document.getElementById('hero-badge').innerText = trans[currentLang].badge;
+            document.getElementById('hero-welcome').innerText = trans[currentLang].heroWelcome;
+            document.getElementById('hero-name').innerText = trans[currentLang].heroName;
+            document.getElementById('hero-sub').innerText = trans[currentLang].heroSub;
+            document.getElementById('hero-desc').innerText = trans[currentLang].heroDesc;
+            document.getElementById('btn-calc').innerText = trans[currentLang].btnCalc;
+            document.getElementById('btn-wa').innerHTML = `${trans[currentLang].btnWa} <i class="fab fa-whatsapp ms-2"></i>`;
+
+            document.getElementById('stat-1').innerText = trans[currentLang].stat1;
+            document.getElementById('stat-2').innerText = trans[currentLang].stat2;
+            document.getElementById('stat-3').innerText = trans[currentLang].stat3;
+
+            document.getElementById('about-span').innerText = trans[currentLang].aboutSpan;
+            document.getElementById('about-title').innerText = trans[currentLang].aboutTitle;
+            document.getElementById('about-p1').innerText = trans[currentLang].aboutP1;
+            document.getElementById('about-p2').innerText = trans[currentLang].aboutP2;
+            document.getElementById('about-c1-t').innerText = trans[currentLang].aboutC1T;
+            document.getElementById('about-c1-d').innerText = trans[currentLang].aboutC1D;
+            document.getElementById('about-c2-t').innerText = trans[currentLang].aboutC2T;
+            document.getElementById('about-c2-d').innerText = trans[currentLang].aboutC2D;
+            document.getElementById('about-c3-t').innerText = trans[currentLang].aboutC3T;
+            document.getElementById('about-c3-d').innerText = trans[currentLang].aboutC3D;
+            document.getElementById('about-c4-t').innerText = trans[currentLang].aboutC4T;
+            document.getElementById('about-c4-d').innerText = trans[currentLang].aboutC4D;
+
+            document.getElementById('serv-span').innerText = trans[currentLang].servSpan;
+            document.getElementById('serv-title').innerText = trans[currentLang].servTitle;
+            document.getElementById('serv-1-t').innerText = trans[currentLang].serv1t;
+            document.getElementById('serv-1-d').innerText = trans[currentLang].serv1d;
+            document.getElementById('serv-2-t').innerText = trans[currentLang].serv2t;
+            document.getElementById('serv-2-d').innerText = trans[currentLang].serv2d;
+            document.getElementById('serv-3-t').innerText = trans[currentLang].serv3t;
+            document.getElementById('serv-3-d').innerText = trans[currentLang].serv3d;
+
+            document.getElementById('calc-span').innerText = trans[currentLang].calcSpan;
+            document.getElementById('calc-title').innerText = trans[currentLang].calcTitle;
+            document.getElementById('calc-p1').innerText = trans[currentLang].calcP1;
+            document.getElementById('calc-note').innerText = trans[currentLang].calcNote;
+            document.getElementById('calc-note-desc').innerText = trans[currentLang].calcNoteDesc;
+            document.getElementById('calc-amt-lbl').innerText = trans[currentLang].calcAmtLbl;
+            document.getElementById('calc-currency').innerText = trans[currentLang].calcCurrency;
+            document.getElementById('calc-dur-lbl').innerText = trans[currentLang].calcDurLbl;
+            document.getElementById('calc-years').innerText = trans[currentLang].calcYears;
+            document.getElementById('calc-est-lbl').innerText = trans[currentLang].calcEstLbl;
+            document.getElementById('calc-est-sub').innerText = trans[currentLang].calcEstSub;
+            document.getElementById('calc-curr-mo').innerText = trans[currentLang].calcCurrMo;
+            document.getElementById('calc-btn').innerText = trans[currentLang].calcBtn;
+
+            document.getElementById('cta-title').innerText = trans[currentLang].ctaTitle;
+            document.getElementById('cta-desc').innerText = trans[currentLang].ctaDesc;
+            document.getElementById('cta-wa').innerHTML = `${trans[currentLang].ctaWa} <i class="fab fa-whatsapp ms-2"></i>`;
+            document.getElementById('cta-phone').innerHTML = `${trans[currentLang].ctaPhone} <i class="fas fa-phone ms-2"></i>`;
+
+            document.getElementById('foot-copy').innerText = trans[currentLang].footCopy;
+            document.getElementById('foot-legal').innerText = trans[currentLang].footLegal;
+
+            calculateLoan();
+        }
+    </script>
+</body>
+
+</html>
